@@ -1,0 +1,59 @@
+# ── Build outputs ─────────────────────────────────────────────────────────────
+build/
+out/
+cmake-build-*/
+
+# ── CMake cache & generated files ─────────────────────────────────────────────
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+CTestTestfile.cmake
+_deps/
+
+# ── FetchContent cache (nlohmann/json, doctest 등) ────────────────────────────
+*-prefix/
+*-subbuild/
+
+# ── Compiled binaries ─────────────────────────────────────────────────────────
+*.o
+*.a
+*.so
+*.dylib
+*.exe
+fde_cli
+fde_tests
+
+# ── IDE / editor ──────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.user
+*.suo
+*.sln.docinfo
+.vs/
+*.code-workspace
+
+# ── macOS ─────────────────────────────────────────────────────────────────────
+.DS_Store
+.AppleDouble
+
+# ── Linux ─────────────────────────────────────────────────────────────────────
+*~
+
+# ── Windows ───────────────────────────────────────────────────────────────────
+Thumbs.db
+
+# ── Test / analysis output files ──────────────────────────────────────────────
+result.json
+result.csv
+*.result.json
+
+# ── 민감한 연구 데이터 (실제 피험자 SNP / 설문 파일) ──────────────────────────
+# sample_* 파일은 예시라 포함, 실제 데이터는 제외
+data/subjects/
+data/private/
+*.vcf.gz
+subject_*.json
+subject_*.vcf
+subject_*.csv

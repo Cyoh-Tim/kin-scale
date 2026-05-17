@@ -1,0 +1,18 @@
+{
+  "subject_id": "S001",
+  "items": {
+    "ecr_anxiety_1":    4,
+    "ecr_anxiety_2":    3,
+    "ecr_anxiety_3":    5,
+    "ecr_avoidance_1":  2,
+    "ecr_avoidance_2":  2,
+    "ecr_avoidance_3":  3,
+    "pbi_care_1":       3,
+    "pbi_care_2":       4,
+    "big5_neuroticism_1": 4,
+    "big5_neuroticism_2": 3,
+    "big5_extraversion_1": 3,
+    "big5_agreeableness_1": 5,
+    "big5_conscientiousness_1": 4
+  }
+}

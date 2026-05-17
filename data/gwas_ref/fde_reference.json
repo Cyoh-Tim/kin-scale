@@ -1,0 +1,17 @@
+{
+  "traits": [
+    { "trait": "attachment_anxiety",    "h2": 0.42, "h2_se": 0.05, "reference": "Fraley_Roisman_2019" },
+    { "trait": "attachment_avoidance",  "h2": 0.39, "h2_se": 0.05, "reference": "Fraley_Roisman_2019" },
+    { "trait": "neuroticism",           "h2": 0.48, "h2_se": 0.04, "reference": "Vukasovic_Bratko_2015" },
+    { "trait": "agreeableness",         "h2": 0.40, "h2_se": 0.04, "reference": "Vukasovic_Bratko_2015" },
+    { "trait": "social_bonding",        "h2": 0.45, "h2_se": 0.06, "reference": "Feldman_2017" },
+    { "trait": "family_cohesion",       "h2": 0.35, "h2_se": 0.07, "reference": "Burt_2009" }
+  ],
+  "snp_effects": [
+    { "rsid": "rs53576",   "trait": "social_bonding",   "effect_allele": "G", "beta":  0.18, "pval": 0.003, "eaf": 0.62 },
+    { "rsid": "rs2254298", "trait": "attachment_anxiety","effect_allele": "A", "beta":  0.22, "pval": 0.008, "eaf": 0.34 },
+    { "rsid": "rs1042615", "trait": "social_bonding",   "effect_allele": "A", "beta":  0.14, "pval": 0.02,  "eaf": 0.48 },
+    { "rsid": "rs3021529", "trait": "social_bonding",   "effect_allele": "G", "beta":  0.11, "pval": 0.04,  "eaf": 0.51 },
+    { "rsid": "rs4680",    "trait": "neuroticism",      "effect_allele": "A", "beta":  0.09, "pval": 0.015, "eaf": 0.50 }
+  ]
+}
